@@ -1,0 +1,152 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    border-radius: 1rem;
+    margin-bottom: 1rem;
+    
+    font-family: "Outfit", sans-serif;
+    color: var(--Stone600)
+}
+
+
+:root{
+--White: hsl(0, 0%, 100%);
+
+--Stone100: hsl(30, 54%, 90%);
+--Stone150: hsl(30, 18%, 87%);
+--Stone600: hsl(30, 10%, 34%);
+--Stone900: hsl(24, 5%, 18%);
+
+--Brown800: hsl(14, 45%, 36%);
+
+--Rose800: hsl(332, 51%, 32%);
+--Rose50: hsl(330, 100%, 98%)
+}
+
+html{
+    background: var(--Stone100);
+    display: flex;
+    justify-content: center;
+}
+body{
+    width: min(42rem, 100%);
+    padding: 2.5rem;  
+    background: var(--White);
+    margin: clamp(0rem, (100vw - 42rem) / 2, 5rem) auto;
+
+}
+img{
+    width: 100%;
+}
+
+h1, h2{
+    font-family: "Young Serif", serif;
+}
+
+h1{
+    color: var(--Stone900)
+}
+h2{
+    color: var(--Brown800)
+}
+
+hr {
+  border: none;
+  border-bottom: 1px solid var(--Stone150);
+}
+/** ========================
+==== PREPARATION TIME DIV ===
+============================**/
+.preparation-container{
+    background: var(--Rose50);
+    padding: 2rem 2rem;
+}
+
+.preparation-container h3{
+    color: var(--Rose800);
+}
+
+.preparation-container ul{
+    padding: 0rem 2rem;
+}
+
+.preparation-container li{
+    padding: 0rem 1.5rem;
+}
+.preparation-container li::marker{
+    color: var(--Rose800);
+}
+
+/** ========================
+==== INGREDIENTS ===
+============================**/
+
+.ingredients-container ul{
+    padding: 0rem 1.5rem;
+}
+.ingredients-container li{
+    padding: 0rem 1.5rem;
+}
+
+.ingredients-container li::marker{
+    color: var(--Brown800);
+    font-size: 0.8rem;
+}
+
+/** ========================
+==== iNSTRUCTIONS ===
+============================**/
+
+.instructions-container ol{
+    padding: 0rem 1.5rem;
+}
+.instructions-container li{
+    padding: 0rem 1.5rem;
+}
+
+.instructions-container li::marker{
+    color: var(--Brown800);
+    font-weight: bold;
+}
+
+/** ========================
+==== NUTRITION ============
+============================**/
+
+.nutrition-container table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.nutrition-container tr {
+  border-bottom: 1px solid var(--Stone150);
+}
+
+.nutrition-container tr:last-child {
+  border-bottom: none;
+}
+
+.nutrition-container td {
+  padding: 1rem;
+}
+
+.column-value{
+    color: var(--Brown800);
+    font-weight: 800;
+}
+
+.attribution{
+    text-align: center;
+    padding: 0 1rem;
+}
+
+/** ========================
+==== responsive ============
+============================**/
+
+@media (max-width: 675px) {
+    *{
+        border-radius: 0px;
+    }
+}
